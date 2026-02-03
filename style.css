@@ -1,0 +1,460 @@
+@charset "utf-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  font-weight: normal;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f0f0f0;
+  font-size: 0.875rem;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+}
+
+h2 span {
+  display: block;
+}
+
+h2 span:first-child {
+  font-size: 32px;
+  letter-spacing: .28em;
+  line-height: 1;
+}
+
+
+h2 span:last-child {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+h2::after {
+  content: "";
+  border-bottom: 1px solid #000;
+  display: block;
+  width: 56px;
+  margin: 22px 0 50px;
+}
+
+
+
+
+/* ヘッダー */
+header {
+  height: 80px;
+  padding-left: 16px;
+}
+
+header>div {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+header nav ul {
+  display: flex;
+  align-items: center;
+}
+
+header nav li {
+  margin-left: 30px;
+}
+
+.contact {
+  margin-left: auto;
+  width: 200px;
+  height: 80px;
+  line-height: 80px;
+  background: #000;
+  color: #fff;
+  text-align: center;
+  display: block;
+}
+
+.logo {
+  width: 100px;
+  line-height: 1px;
+  margin-right: 60px;
+}
+
+.contact:hover {
+  background-color: #333;
+}
+
+/* main visual */
+.mainvisual {
+  margin-bottom: 120px;
+  width: 100%;
+  height: calc(100vh - 80px);
+}
+
+.mainvisual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* news */
+.news {
+  max-width: 1032px;
+  margin: 0 auto;
+  margin-bottom: 120px;
+}
+
+.news ul {
+  display: flex;
+}
+
+.news li {
+  flex: 1;
+  padding: 16px 0;
+}
+
+.news li+li {
+  border-left: 1px solid #000;
+  padding-left: 20px;
+}
+
+.news li>div {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.news li>div span {
+  display: inline-block;
+  background: #000;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 10px;
+  line-height: 1;
+}
+
+.news li p {
+  margin-top: 12px;
+  font-size: 16px;
+}
+
+
+/* ===== ABOUT ===== */
+.about {
+  display: flex;
+  width: 100%;
+  margin-bottom: 120px;
+  height: 400px;
+}
+
+.about-img,
+.about-text {
+  flex: 1;
+}
+
+.about-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-text {
+  padding: 180px 5% 0 5%;
+}
+
+/* ===== BUSINESS ===== */
+.business {
+  max-width: 1032px;
+  margin: 0 auto 120px;
+  padding: 0 16px;
+}
+
+.business-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 80px;
+  margin-top: 60px;
+}
+
+.business-item {
+  width: calc(50% - 40px);
+}
+
+.business-item:nth-child(odd) {
+  margin-top: 140px;
+}
+
+.business-item p {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.business-item img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== COMPANY ===== */
+.company {
+  max-width: 1032px;
+  margin: 0 auto 120px;
+  padding: 128px 16px;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  position: relative;
+}
+
+.company>div:first-child {
+  background: #fff;
+  padding: 80px 60px;
+  flex: 1;
+  position: relative;
+  z-index: 1;
+}
+
+.company .img {
+  flex: 1.2;
+  position: relative;
+  z-index: 2;
+}
+
+.company .img img {
+  width: 150%;
+  display: block;
+  transform: translateX(-120px);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #fff;
+  padding: 64px 0 40px;
+}
+
+.footer-inner {
+  max-width: 1032px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-logo img {
+  width: 120px;
+}
+
+.footer-info {
+  text-align: right;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.footer-copy {
+  display: block;
+  margin-top: 80px;
+  text-align: center;
+  font-size: 12px;
+}
+
+
+/* =========================
+   SP
+========================= */
+@media (max-width: 768px) {
+
+  /* ===== 共通余白 ===== */
+  .news,
+  .business,
+  .company,
+  .footer-inner {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  /* ===== HEADER ===== */
+  header {
+    height: auto;
+    padding: 12px 16px;
+  }
+
+  header>div {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .logo {
+    width: 80px;
+    margin-right: 0;
+  }
+
+  header nav {
+    width: 100%;
+  }
+
+  header nav ul {
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  header nav li {
+    margin-left: 0;
+  }
+
+  .contact {
+    display: none;
+  }
+
+  /* ===== MAIN VISUAL ===== */
+  .mainvisual {
+    margin-bottom: 64px;
+    height: 60vh;
+  }
+
+  /* ===== h2（見出し） ===== */
+  h2 span:first-child {
+    font-size: 26px;
+  }
+
+  h2::after {
+    margin: 16px 0 32px;
+  }
+
+  /* ===== NEWS ===== */
+  .news {
+    margin-bottom: 64px;
+  }
+
+  .news ul {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .news li {
+    padding: 12px 0;
+  }
+
+  .news li+li {
+    padding-left: 0;
+    padding-top: 18px;
+    border: none;
+  }
+
+  .news li time {
+    font-size: 12px;
+    opacity: .7;
+  }
+
+  .news li p {
+    font-size: 15px;
+  }
+
+
+
+  /* ===== ABOUT ===== */
+  .about {
+    flex-direction: column;
+    height: auto;
+    margin-bottom: 64px;
+  }
+
+  .about-img {
+    height: 220px;
+  }
+
+  .about-img img {
+    height: 100%;
+  }
+
+  .about-text {
+    padding: 24px 16px 0;
+  }
+
+  /* ===== BUSINESS ===== */
+  .business {
+    margin-bottom: 64px;
+  }
+
+  .business-list {
+    gap: 24px;
+    margin-top: 32px;
+  }
+
+  .business-item {
+    width: 100%;
+  }
+
+  .business-item:nth-child(odd) {
+    margin-top: 0;
+  }
+
+  .business-item img {
+    height: 180px;
+  }
+
+  /* ===== COMPANY ===== */
+  .company {
+    flex-direction: column;
+    gap: 24px;
+    padding: 64px 16px;
+    margin-bottom: 64px;
+  }
+
+  .company>div:first-child {
+    padding: 40px 20px;
+    width: 100%;
+  }
+
+  .company .img {
+    width: 100%;
+  }
+
+  .company .img img {
+    width: 100%;
+    max-width: 100%;
+    transform: none;
+  }
+
+  .company .info {
+    grid-template-columns: 90px 1fr;
+    row-gap: 12px;
+    column-gap: 16px;
+  }
+
+  /* ===== FOOTER ===== */
+  .footer {
+    padding: 56px 0 32px;
+  }
+
+  .footer-main {
+    flex-direction: column;
+    gap: 28px;
+    align-items: center;
+  }
+
+  .footer-info {
+    text-align: center;
+  }
+
+  .footer-copy {
+    margin-top: 40px;
+  }
+}
